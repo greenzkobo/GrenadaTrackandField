@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { getAgeGroup, AGE_GROUPS, isValidAgeGroup } from './ageGroupUtils';
+import { getAgeGroup, AGE_GROUPS, isValidAgeGroup } from '../src/lib/ageGroupUtils';
 
 describe('ageGroupUtils', () => {
   describe('getAgeGroup', () => {
