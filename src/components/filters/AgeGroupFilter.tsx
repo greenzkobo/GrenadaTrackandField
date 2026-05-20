@@ -58,7 +58,7 @@ export function AgeGroupFilter({
     if (current !== selectedAgeGroup) {
       setSelectedAgeGroup(current);
     }
-  }, [searchParams]);
+  }, [searchParams, selectedAgeGroup]);
 
   const handleAgeGroupSelect = (ageGroup: AgeGroup) => {
     setSelectedAgeGroup(ageGroup);
